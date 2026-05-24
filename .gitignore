@@ -1,0 +1,10 @@
+# Ignore environment file
+.env
+
+# Ignore Learning folder
+Learning/
+
+# Optional (recommended)
+__pycache__/
+*.pyc
+venv/
